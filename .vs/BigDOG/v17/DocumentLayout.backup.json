@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\test\\EasyxTest\\BigDOG\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{86A10ADB-A62D-4CAF-9E18-E0B23AB1A11E}|BigDOG\\BigDOG.vcxproj|D:\\test\\EasyxTest\\BigDOG\\BigDOG\\\u6E90.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{86A10ADB-A62D-4CAF-9E18-E0B23AB1A11E}|BigDOG\\BigDOG.vcxproj|solutionrelative:BigDOG\\\u6E90.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 312,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "\u6E90.cpp",
+              "DocumentMoniker": "D:\\test\\EasyxTest\\BigDOG\\BigDOG\\\u6E90.cpp",
+              "RelativeDocumentMoniker": "BigDOG\\\u6E90.cpp",
+              "ToolTip": "D:\\test\\EasyxTest\\BigDOG\\BigDOG\\\u6E90.cpp",
+              "RelativeToolTip": "BigDOG\\\u6E90.cpp",
+              "ViewState": "AgIAABACAAAAAAAAAAAiwB8CAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-07-14T15:15:24.387Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
